@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Weather API">
+        <div class="slds-var-m-around-medium">
+            <lightning-input onchange={handleonchange} label="Search City">
+            </lightning-input>
+            <br/>
+            <lightning-button label="Get Weather" onclick={buttonClick}>
+            </lightning-button>
+            <br/>
+            <img src={imageURL} />
+            <b>{condition}</b>
+            <br/>
+            <b>{timezone}</b>
+        </div>
+    </lightning-card>
+</template>
